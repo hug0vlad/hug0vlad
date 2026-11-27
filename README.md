@@ -14,9 +14,7 @@ $${\color{black}-\}$$
 
 $${\color{#c8a03d}check\ out\ strawpage\ for\ info!}$$
 
-<a href="https://soulwirezx.straw.page/">
-  <img src="https://img.shields.io/badge/꣑୧%20strawpage%20୨९-8A6B9C?style=for-the-badge" alt="꣑୧ strawpage ୨९">
-</a>
+strawpage soon! currently reworking...
 
 $${\color{black}-\}$$
 
