@@ -1,6 +1,6 @@
 <div align="center">
   
-  ![Profile Views](https://komarev.com/ghpvc/?username=rainedscythe&label=Profile%20views&color=7a619b&style=flat)
+  ![Profile Views](https://komarev.com/ghpvc/?username=hug0vlad&label=Profile%20views&color=7a619b&style=flat)
 
   <img width="1640" height="134" alt="New Project" src="https://github.com/user-attachments/assets/4581ebff-3548-4d56-b07e-5ac6a4e0041f"/>
 
